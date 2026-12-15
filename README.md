@@ -1,4 +1,4 @@
-# RC PHASE SHIFT AND WIEN BRIDGE OSCILLATOR
+\# RC PHASE SHIFT AND WIEN BRIDGE OSCILLATOR
 ## AIM:
 To construct a RC phase shift and Wien bridge oscillator to generate sine wave using op-amp.
 
